@@ -1,0 +1,28 @@
+1. C# is the most commonly used programming language with .NET
+2. .NET is free, works on different operating systems, and is open source.
+3. Cross platform means it can be used on any operating system and open source means its souce code is publically available. So, developers can know ki how was .NET made and can even 
+  change the code if they want to make something else or want to extend .net.
+4. Programs written in C# can run on many different types of devices and systems like IoT devices and Cloud.
+5. You can use C# to create applications for phones, desktop computers, laptops, and servers.
+6. C# is mainly based on object-oriented programming, but it also includes features from other programming styles, especially functional programming.
+7. C# gives you some features that allow you to write very efficient code without normally having to use dangerous memory operations (using pointers).
+8. A large part of the code that makes .NET work, including many of its libraries, is written in C#. When C# and .NET improve, developers who use .NET can benefit from those improvements.
+9. C# is related to programming languages like C and C++. They have many similar rules and syntax. They are like the languages of the same family.
+10. If you already know C, C++, JavaScript, TypeScript, or Java, C# will look familiar because they use many similar programming rules.
+11. In C#, you normally put ; at the end of a statement. 
+12. C# identifiers are case-sensitive.
+13. C# uses { } to show where a block of code starts and ends.
+14. C# has statements that allow your program to make decisions like if and else.
+15. C# has loops that allow you to repeat code.
+16. C# has foreach, which makes it easy to go through every item in a collection.
+List<string> names = new List<string>
+{
+    "John",
+    "Sarah",
+    "Mike"
+};
+then you can use it like:
+foreach (string name in names)
+{
+    Console.WriteLine(name);
+}
