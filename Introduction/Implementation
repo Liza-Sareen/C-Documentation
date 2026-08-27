@@ -1,0 +1,23 @@
+The line starting with // is a single line comment. C# single line comments start with // and continue to the end of the current line. C# also supports multi-line comments. Multi-line comments start with /* and end with */
+Console.WriteLine() displays something on the screen. Console class has a method called Writeline. System is the namespace/location of the Console class. We have pre defined classes 
+and we just import/use those classes, for their functions.
+The standard class libraries provide this class, and every C# program automatically references these libraries by default. So atleast you do not need to import the libraries.
+function <--- class <--- namespace
+In Modern C#, you can simply write your code and run it, it will automatically run. In older versions, we needed to specify the main() function inside the class for implementing our code.
+like: class a{
+          public static main() { then your code }
+  }
+This older format is still valid and contains many of the basic concepts in all C# programs.
+
+using System;
+﻿namespace TourOfCsharp;
+
+class Program
+{
+    static void Main()
+    {
+        // This line prints "Hello, World" 
+        Console.WriteLine("Hello, World");
+    }
+}
+C# is a compiled language.
