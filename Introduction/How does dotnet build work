@@ -1,0 +1,30 @@
+Jab aap code karoge for C#, to ek folder mei .cs files hongi jinmei c# likha hoga and ek .csproj file hogi. 
+Ye csproj file har folder mei hogi.
+You wrote these files yourself. They contain C# source code (code written by human).
+-------------
+Now you run "dotnet build"; You're basically telling .NET: Take my C# code and prepare it so that it can be run.
+So basically aap .NET ko apna code input mei de rahe ho and it is giving kinda executable in output. (remember, its kinda;).
+.NET calls a C# compiler. The compiler checks syntax, variable types, methods (if they exist as per interfaces), Are there errors?
+If everything is correct, it converts your code to a language .NET understands, called intermediate language. (like .dll files)
+Compile means to convert your source code into a form that can be executed by the computer/.NET runtime
+-------------
+Q: dotnet build does not mean "run my program."
+Like we said ki dotnet build executable mei convert karta nahi hai, but its kind of .exe.
+You use the dotnet build command to compile a group of source files into a binary package.
+-------------
+Then, you use the dotnet run command to run the program. (You can simplify this process because dotnet run compiles the program before running it if necessary.) 
+dotnet build is basically a tool which comes with options like --configuration Release to tell how you want to build it. So basically the idea is that you can control the tool (dotnet build).
+These extra things are called command-line options/switches like --configuration release.
+CLI means Command-Line Interface.It means you can interact with .NET by typing commands in a terminal/PowerShell. CLI is basically that power.
+examples:
+dotnet build
+dotnet run
+dotnet test
+dotnet new
+Instead of clicking buttons in Visual Studio, you can tell .NET what to do by typing commands.
+When you install the .NET SDK, You get dotnet CLI power and You can run commands such as examples.
+The CLI can create a new project for you, files for you. This can create a basic C# console application with files such as:
+MyProject/
+├── Program.cs
+└── MyProject.csproj
+If you want to run a single file: dotnet run hello-world.cs. You don't need to first create a .csproj project. 
